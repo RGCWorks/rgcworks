@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#FFFFFF"/>
+  <g transform="translate(19.50,94.68) scale(1.1053)">
+    <g fill="#1F1F1D" fill-rule="evenodd">
+      <path id="glyph-R" d="M 24.20 39.55 L 96.80 39.55 C 120.19 39.55 139.15 58.51 139.15 81.90 C 139.15 103.42 128.90 121.75 111.40 124.25 L 144.60 172.80 L 102.50 172.80 L 77.00 133.80 L 61.00 133.80 L 61.00 172.80 L 24.20 172.80 Z M 61.00 71.80 L 88.20 71.80 A 15.60 15.60 0 0 1 88.20 103.00 L 61.00 103.00 Z"/>
+      <path id="glyph-G" d="M 270.36 62.65 A 69.43 69.43 0 1 0 271.50 148.58 L 271.50 95.90 L 212.00 95.90 L 212.00 122.00 L 236.10 122.00 L 236.10 139.22 A 38.33 38.33 0 1 1 246.19 82.22 Z"/>
+    </g>
+    <g fill="#E51C19" fill-rule="evenodd">
+      <path d="M 403.76 64.00 A 69.73 69.73 0 1 0 403.76 148.32 L 376.44 127.58 A 35.43 35.43 0 1 1 376.44 84.74 Z"/>
+    </g>
+  </g>
+  <text x="256" y="382" text-anchor="middle" fill="#1F1F1D"
+        font-family="Montserrat, 'DejaVu Sans', sans-serif" font-weight="700"
+        font-size="88" letter-spacing="14">WORKS</text>
+</svg>
